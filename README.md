@@ -1,2 +1,2 @@
 # CoTRN
-Research.
+Technical Reports for CoTRN Research.
